@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.manzil-contain div{
+    padding: 12px 24px;
+    border-radius: 50px;
+    background-color: #6e010d;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    min-width: 120px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.manzil-contain{
+    padding: 10px 30px;
+    gap: 20px;
+    border: 1px solid black;
+}
